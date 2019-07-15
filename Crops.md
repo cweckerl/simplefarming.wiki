@@ -1,1 +1,1 @@
-Cantaloupe ![](https://imgur.com/ywac7C4)
+Cantaloupe ![](https://i.imgur.com/ywac7C4.png)
