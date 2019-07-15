@@ -3,6 +3,8 @@ Simple Farming is a [Forge](https://files.minecraftforge.net/maven/net/minecraft
 
 Downloads are available on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/simple-farming)
 
+A brief tutorial is explained [here](https://github.com/enemeez/simplefarming/wiki/Getting-Started)
+
 ## Features
 * Crops
 * Bushes
