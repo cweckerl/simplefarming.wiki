@@ -1,4 +1,4 @@
-Much like vanilla Minecraft, seeds can be gathered by breaking grass or wild crops depending on the config options. The different seed types are listed below.
+Much like vanilla Minecraft, seeds can be gathered by breaking grass or wild crops depending on your config options. The different seed types are listed below.
 
 * Cantaloupe seeds
 * Carrot seeds
