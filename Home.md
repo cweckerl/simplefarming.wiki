@@ -5,4 +5,4 @@ Downloads are available on [CurseForge](https://www.curseforge.com/minecraft/mc-
 
 To view specific mod features, reference the sidebar to the right of this text.
 
-![Hierarchy of Crops](https://i.imgur.com/ginlJCJ.jpg)
+![Hierarchy of Crops](https://i.imgur.com/pY87deq.jpg)
