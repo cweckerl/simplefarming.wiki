@@ -1,0 +1,5 @@
+With the large variety of vegetables and fruits, it can sometimes be difficult deciding what to plant. This image may help with your decision:
+
+![Hierarchy of Crops](https://i.imgur.com/pY87deq.jpg)
+
+Berry and fruit harvesting is far less complex. Each fruit will give you 4 hunger and 0.3 saturation, and each berry will give you 2 hunger and 0.1 saturation.
