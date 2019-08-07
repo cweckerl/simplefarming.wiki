@@ -19,6 +19,7 @@
 
 ## Chocolate Cake
 <img src="https://i.imgur.com/gCoRDD5.png" width="200" height="100">
+
 Can use any grain item (wheat, oat, rice, rye)
 
 ## Wheel of Cheese
