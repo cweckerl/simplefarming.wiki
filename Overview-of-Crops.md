@@ -1,6 +1,6 @@
 With the large variety of vegetables and fruits, it can sometimes be difficult deciding what to plant. This image may help with your decision:
 
-**Note: 8 hunger indicates 4 shanks in-game**
+**Note: 8 hunger indicates 4 shanks in-game, and 1.0 saturation is 2.0 saturation in-game**
 
 ![Hierarchy of Crops](https://i.imgur.com/pY87deq.jpg)
 
