@@ -101,7 +101,7 @@ Can use any grain type (wheat, oat, rice, rye)
 ## Fish Sandwich
 <img src="https://i.imgur.com/kz2klB7.png" width="200" height="100">
 
-Can use any bread type
+Can use lettuce or spinach and any bread type
 
 ## Fruit Salad
 <img src="https://i.imgur.com/xTgDgIv.png" width="200" height="100">
@@ -114,7 +114,7 @@ Can use any fruits (i.e. apples, cantaloupe, strawberries)
 ## Hamburger
 <img src="https://i.imgur.com/kEeXpkF.png" width="200" height="100">
 
-Can use any bread type
+Can use lettuce or spinach and any bread type
 
 ## Hotdog
 <img src="https://i.imgur.com/DcS4KNf.png" width="200" height="100">
@@ -172,7 +172,7 @@ Can use any grain type (wheat, oat, rice, rye)
 ## Pulled Pork Sandwich
 <img src="https://i.imgur.com/pgsEJkw.png" width="200" height="100">
 
-Can use any bread type
+Can use lettuce or spinach any bread type
 
 ## Quinoa Salad
 <img src="https://i.imgur.com/S86dhOU.png" width="200" height="100">
@@ -201,10 +201,12 @@ Can use any bread type
 ## Salad
 <img src="https://i.imgur.com/X7iT7ov.png" width="200" height="100">
 
+Can use lettuce or spinach
+
 ## Sandwich
 <img src="https://i.imgur.com/I7tlQ7g.png" width="200" height="100">
 
-Can use any bread type
+Can use lettuce or spinach and any bread type
 
 ## Spaghetti
 <img src="https://i.imgur.com/2arSlTZ.png" width="200" height="100">
