@@ -28,6 +28,7 @@ Can use any grain item (wheat, oat, rice, rye)
 # Meals
 ## Banana Bread
 <img src="https://i.imgur.com/TXNim53.png" width="200" height="100">
+
 Can use any grain item (wheat, oat, rice, rye)
 
 ## Beef Curry
@@ -35,10 +36,12 @@ Can use any grain item (wheat, oat, rice, rye)
 
 ## BLT
 <img src="https://i.imgur.com/clDm9v5.png" width="200" height="100">
+
 Can use any bread type
 
 ## Caesar Salad
 <img src="https://i.imgur.com/5HNyYQw.png" width="200" height="100">
+
 Can use lettuce or spinach
 
 ## Cassava Cake
@@ -47,6 +50,7 @@ Can use lettuce or spinach
 ## Cheeseburger
 <img src="https://i.imgur.com/XUHbQhK.png" width="200" height="100">
 <img src="https://i.imgur.com/P9zAyd1.png" width="200" height="100">
+
 Can use lettuce or spinach and any bread type
 
 ## Chicken Noodle Soup
@@ -54,6 +58,7 @@ Can use lettuce or spinach and any bread type
 
 ## Chicken Parmesan
 <img src="https://i.imgur.com/gyiQ4Jx.png" width="200" height="100">
+
 Can use any grain type (wheat, oat, rice, rye)
 
 ## Chicken Curry
@@ -61,6 +66,7 @@ Can use any grain type (wheat, oat, rice, rye)
 
 ## Chili
 <img src="https://i.imgur.com/wWC3hRR.png" width="200" height="100">
+
 Can use pepper or habanero
 
 ## Chocolate
@@ -68,10 +74,12 @@ Can use pepper or habanero
 
 ## Corn Salad
 <img src="https://i.imgur.com/flxQ47T.png" width="200" height="100">
+
 Can use lettuce or spinach
 
 ## Cornbread
 <img src="https://i.imgur.com/UgTWVAl.png" width="200" height="100">
+
 Can use any grain type (wheat, oat, rice, rye)
 
 ## Cucumber Soup
@@ -79,6 +87,7 @@ Can use any grain type (wheat, oat, rice, rye)
 
 ## Egg Sandwich
 <img src="https://i.imgur.com/AeXuOLM.png" width="200" height="100">
+
 Can use any bread type
 
 ## Eggplant Parmesan
@@ -86,14 +95,17 @@ Can use any bread type
 
 ## Fish Fillet
 <img src="https://i.imgur.com/Cdvg9hX.png" width="200" height="100">
+
 Can use any grain type (wheat, oat, rice, rye)
 
 ## Fish Sandwich
 <img src="https://i.imgur.com/kz2klB7.png" width="200" height="100">
+
 Can use any bread type
 
 ## Fruit Salad
 <img src="https://i.imgur.com/xTgDgIv.png" width="200" height="100">
+
 Can use any fruits (i.e. apples, cantaloupe, strawberries)
 
 ## Golden Habanero
@@ -101,10 +113,12 @@ Can use any fruits (i.e. apples, cantaloupe, strawberries)
 
 ## Hamburger
 <img src="https://i.imgur.com/kEeXpkF.png" width="200" height="100">
+
 Can use any bread type
 
 ## Hotdog
 <img src="https://i.imgur.com/DcS4KNf.png" width="200" height="100">
+
 Can use any bread type
 
 ## Jaffa Cake
@@ -121,6 +135,7 @@ Can use any bread type
 
 ## Noodles
 <img src="https://i.imgur.com/wEBVohw.png" width="200" height="100">
+
 Can use any grain type (wheat, oat, rice, rye)
 
 ## Oat Bread
@@ -134,6 +149,7 @@ Can use any grain type (wheat, oat, rice, rye)
 
 ## Pancakes
 <img src="https://i.imgur.com/865mKmG.png" width="200" height="100">
+
 Can use any grain type (wheat, oat, rice, rye)
 
 ## Pasta
@@ -147,6 +163,7 @@ Can use any grain type (wheat, oat, rice, rye)
 
 ## Pizza
 <img src="https://i.imgur.com/Pfhttvd.png" width="200" height="100">
+
 Can use any grain type (wheat, oat, rice, rye)
 
 ## Pork Curry
@@ -154,6 +171,7 @@ Can use any grain type (wheat, oat, rice, rye)
 
 ## Pulled Pork Sandwich
 <img src="https://i.imgur.com/pgsEJkw.png" width="200" height="100">
+
 Can use any bread type
 
 ## Quinoa Salad
@@ -193,6 +211,7 @@ Can use any bread type
 ## Spinach Mushroom Quiche
 <img src="https://i.imgur.com/9mxUCGt.png" width="200" height="100">
 <img src="https://i.imgur.com/mONgtnc.png" width="200" height="100">
+
 Can use any grain type (wheat, oat, rice, rye)
 
 ## Squash Casserole
@@ -215,14 +234,17 @@ Can use any grain type (wheat, oat, rice, rye)
 
 ## Vegetable Curry
 <img src="https://i.imgur.com/htsONrh.png" width="200" height="100">
+
 Can use any vegetable
 
 ## Vegetable Medley
 <img src="https://i.imgur.com/QxXrVa0.png" width="200" height="100">
+
 Can use any vegetables (i.e. eggplant, carrot, squash)
 
 ## Veggie Burger
 <img src="https://i.imgur.com/xQ9D7t2.png" width="200" height="100">
+
 Can use lettuce or spinach and any bread type
 
 # Pies
@@ -256,7 +278,9 @@ Can use lettuce or spinach and any bread type
 
 
 # Cooking
+
 All items can be cooked on a campfire or in a smoker or furnace
+
 ## Baked Yam
 <img src="https://i.imgur.com/YvO2sg7.png" width="200" height="100">
 
@@ -287,6 +311,7 @@ All items can be cooked on a campfire or in a smoker or furnace
 # Misc
 ## Vinegar
 <img src="https://i.imgur.com/f8HWDpE.png" width="200" height="100">
+
 Can use oat, rye, rice, apricot, raspberries, wheat, sugar cane, or apples
 
 
