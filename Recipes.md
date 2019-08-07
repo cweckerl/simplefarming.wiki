@@ -19,6 +19,7 @@
 
 ## Chocolate Cake
 <img src="https://i.imgur.com/gCoRDD5.png" width="200" height="100">
+Can use any grain item (wheat, oat, rice, rye)
 
 ## Wheel of Cheese
 <img src="https://i.imgur.com/QJY13oR.png" width="200" height="100">
@@ -26,15 +27,18 @@
 # Meals
 ## Banana Bread
 <img src="https://i.imgur.com/TXNim53.png" width="200" height="100">
+Can use any grain item (wheat, oat, rice, rye)
 
 ## Beef Curry
 <img src="https://i.imgur.com/gCkgn9D.png" width="200" height="100">
 
 ## BLT
 <img src="https://i.imgur.com/clDm9v5.png" width="200" height="100">
+Can use any bread type
 
 ## Caesar Salad
 <img src="https://i.imgur.com/5HNyYQw.png" width="200" height="100">
+Can use lettuce or spinach
 
 ## Cassava Cake
 <img src="https://i.imgur.com/WJUZFla.png" width="200" height="100">
@@ -42,54 +46,65 @@
 ## Cheeseburger
 <img src="https://i.imgur.com/XUHbQhK.png" width="200" height="100">
 <img src="https://i.imgur.com/P9zAyd1.png" width="200" height="100">
+Can use lettuce or spinach and any bread type
 
 ## Chicken Noodle Soup
 <img src="https://i.imgur.com/cefCWPE.png" width="200" height="100">
 
 ## Chicken Parmesan
 <img src="https://i.imgur.com/gyiQ4Jx.png" width="200" height="100">
+Can use any grain type (wheat, oat, rice, rye)
 
 ## Chicken Curry
 <img src="https://i.imgur.com/aTzbl0Y.png" width="200" height="100">
 
 ## Chili
 <img src="https://i.imgur.com/wWC3hRR.png" width="200" height="100">
+Can use pepper or habanero
 
 ## Chocolate
 <img src="https://i.imgur.com/krAwg6U.png" width="200" height="100">
 
 ## Corn Salad
 <img src="https://i.imgur.com/flxQ47T.png" width="200" height="100">
+Can use lettuce or spinach
 
 ## Cornbread
 <img src="https://i.imgur.com/UgTWVAl.png" width="200" height="100">
+Can use any grain type (wheat, oat, rice, rye)
 
 ## Cucumber Soup
 <img src="https://i.imgur.com/fyQ5YnV.png" width="200" height="100">
 
 ## Egg Sandwich
 <img src="https://i.imgur.com/AeXuOLM.png" width="200" height="100">
+Can use any bread type
 
 ## Eggplant Parmesan
 <img src="https://i.imgur.com/LeZW6wV.png" width="200" height="100">
 
 ## Fish Fillet
 <img src="https://i.imgur.com/Cdvg9hX.png" width="200" height="100">
+Can use any grain type (wheat, oat, rice, rye)
 
 ## Fish Sandwich
 <img src="https://i.imgur.com/kz2klB7.png" width="200" height="100">
+Can use any bread type
 
 ## Fruit Salad
 <img src="https://i.imgur.com/xTgDgIv.png" width="200" height="100">
+Can use any fruits (i.e. apples, cantaloupe, strawberries)
 
 ## Golden Habanero
 <img src="https://i.imgur.com/EUGtMqJ.png" width="200" height="100">
 
 ## Hamburger
 <img src="https://i.imgur.com/kEeXpkF.png" width="200" height="100">
+Can use any bread type
 
 ## Hotdog
 <img src="https://i.imgur.com/DcS4KNf.png" width="200" height="100">
+Can use any bread type
 
 ## Jaffa Cake
 <img src="https://i.imgur.com/uKuOQWe.png" width="200" height="100">
@@ -105,6 +120,7 @@
 
 ## Noodles
 <img src="https://i.imgur.com/wEBVohw.png" width="200" height="100">
+Can use any grain type (wheat, oat, rice, rye)
 
 ## Oat Bread
 <img src="https://i.imgur.com/klUwZAl.png" width="200" height="100">
@@ -117,6 +133,7 @@
 
 ## Pancakes
 <img src="https://i.imgur.com/865mKmG.png" width="200" height="100">
+Can use any grain type (wheat, oat, rice, rye)
 
 ## Pasta
 <img src="https://i.imgur.com/3uC4e5E.png" width="200" height="100">
@@ -129,12 +146,14 @@
 
 ## Pizza
 <img src="https://i.imgur.com/Pfhttvd.png" width="200" height="100">
+Can use any grain type (wheat, oat, rice, rye)
 
 ## Pork Curry
 <img src="https://i.imgur.com/EideG7Z.png" width="200" height="100">
 
 ## Pulled Pork Sandwich
 <img src="https://i.imgur.com/pgsEJkw.png" width="200" height="100">
+Can use any bread type
 
 ## Quinoa Salad
 <img src="https://i.imgur.com/S86dhOU.png" width="200" height="100">
@@ -165,13 +184,15 @@
 
 ## Sandwich
 <img src="https://i.imgur.com/I7tlQ7g.png" width="200" height="100">
+Can use any bread type
 
 ## Spaghetti
 <img src="https://i.imgur.com/2arSlTZ.png" width="200" height="100">
 
-## Spinach Quinoa Quiche
+## Spinach Mushroom Quiche
 <img src="https://i.imgur.com/9mxUCGt.png" width="200" height="100">
 <img src="https://i.imgur.com/mONgtnc.png" width="200" height="100">
+Can use any grain type (wheat, oat, rice, rye)
 
 ## Squash Casserole
 <img src="https://i.imgur.com/DGo8c97.png" width="200" height="100">
@@ -182,7 +203,7 @@
 ## Squash Soup
 <img src="https://i.imgur.com/zK6xVJN.png" width="200" height="100">
 
-## Spinach Mushroom Quiche
+## Spinach Quinoa Quiche
 <img src="https://i.imgur.com/in0zZlr.png" width="200" height="100">
 
 ## Tofu Scramble
@@ -193,12 +214,15 @@
 
 ## Vegetable Curry
 <img src="https://i.imgur.com/htsONrh.png" width="200" height="100">
+Can use any vegetable
 
 ## Vegetable Medley
 <img src="https://i.imgur.com/QxXrVa0.png" width="200" height="100">
+Can use any vegetables (i.e. eggplant, carrot, squash)
 
 ## Veggie Burger
 <img src="https://i.imgur.com/xQ9D7t2.png" width="200" height="100">
+Can use lettuce or spinach and any bread type
 
 # Pies
 ## Apple Pie
@@ -231,6 +255,7 @@
 
 
 # Cooking
+All items can be cooked on a campfire or in a smoker or furnace
 ## Baked Yam
 <img src="https://i.imgur.com/YvO2sg7.png" width="200" height="100">
 
@@ -261,5 +286,6 @@
 # Misc
 ## Vinegar
 <img src="https://i.imgur.com/f8HWDpE.png" width="200" height="100">
+Can use oat, rye, rice, apricot, raspberries, wheat, sugar cane, or apples
 
 
