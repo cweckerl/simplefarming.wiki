@@ -14,10 +14,12 @@ Much like vanilla Minecraft, seeds can be gathered by breaking grass or wild cro
 * Oat seeds
 * Onion seeds
 * Pepper seeds
+* Peanut seeds
 * Potato seeds
 * Radish seeds
 * Rice seeds
 * Rye seeds
+* Sorghum seeds
 * Soybean seeds
 * Spinach seeds
 * Squash seeds
