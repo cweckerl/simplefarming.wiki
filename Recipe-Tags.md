@@ -8,12 +8,12 @@ Sorghum bread
 Cornbread
 Bread *
 
-# Cooked Fish
+### Cooked Fish
 Cooked salmon *
 Fried calamari
 Cooked cod
 
-# Fruits
+### Fruits
 Apple *
 Apricot
 Banana
@@ -33,13 +33,13 @@ Grapes
 Mango
 Melon slice *
 
-# Grain
+### Grain (Non-edible)
 Oat
 Rice
 Rye
 Wheat *
 
-# Jelly Ingredients
+### Jelly Ingredients
 Apple *
 Apricot
 Blackberries
@@ -57,17 +57,17 @@ Grapes
 Mango
 Melon slice *
 
-# Peppers
+### Peppers
 Habanero
 Pepper
 
-# Salad Greens
+### Salad Greens
 Lettuce
 Spinach
 
-#Seeds (currently unused but self-explanatory)
+### Seeds (currently unused but self-explanatory)
 
-#Vegetables
+### Vegetables
 Cassava
 Corn
 Cucumber
@@ -88,7 +88,7 @@ Carrot *
 Beetroot *
 Potato *
 
-# Vinegar Ingredients
+### Vinegar Ingredients
 Oat
 Rye
 Rice
