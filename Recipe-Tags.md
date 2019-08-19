@@ -1,100 +1,100 @@
 Some recipes in Simple Farming are flexible in what ingredients they require. For instance, making a fruit salad allows you to combine any three fruit types with a bowl. This is made possible with tags. Below are all the tags listed out and their respective items. This may be helpful if you are wondering what items can be used for a fruit salad, vegetable medley, etc.
 
 ###  Bread
-Oat bread
-Rye bread
-Rice bread
-Sorghum bread
-Cornbread
-Bread *
+* Oat bread
+* Rye bread
+* Rice bread
+* Sorghum bread
+* Cornbread
+* Bread *
 
 ### Cooked Fish
-Cooked salmon *
-Fried calamari
-Cooked cod
+* Cooked salmon *
+* Fried calamari
+* Cooked cod
 
 ### Fruits
-Apple *
-Apricot
-Banana
-Blackberries
-Blueberries
-Cactus fruit
-Cantaloupe
-Honeydew
-Orange
-Pear
-Plum
-Raspberries
-Strawberries
-Sweet berries *
-Cherries
-Grapes
-Mango
-Melon slice *
+* Apple *
+* Apricot
+* Banana
+* Blackberries
+* Blueberries
+* Cactus fruit
+* Cantaloupe
+* Honeydew
+* Orange
+* Pear
+* Plum
+* Raspberries
+* Strawberries
+* Sweet berries *
+* Cherries
+* Grapes
+* Mango
+* Melon slice *
 
 ### Grain (Non-edible)
-Oat
-Rice
-Rye
-Wheat *
+* Oat
+* Rice
+* Rye
+* Wheat *
 
 ### Jelly Ingredients
-Apple *
-Apricot
-Blackberries
-Blueberries
-Cantaloupe
-Honeydew
-Orange
-Pear
-Plum
-Raspberries
-Strawberries
-Sweet berries *
-Cherries
-Grapes
-Mango
-Melon slice *
+* Apple *
+* Apricot
+* Blackberries
+* Blueberries
+* Cantaloupe
+* Honeydew
+* Orange
+* Pear
+* Plum
+* Raspberries
+* Strawberries
+* Sweet berries *
+* Cherries
+* Grapes
+* Mango
+* Melon slice *
 
 ### Peppers
-Habanero
-Pepper
+* Habanero
+* Pepper
 
 ### Salad Greens
-Lettuce
-Spinach
+* Lettuce
+* Spinach
 
 ### Seeds (currently unused but self-explanatory)
 
 ### Vegetables
-Cassava
-Corn
-Cucumber
-Eggplant
-Habanero
-Lettuce
-Onion
-Pepper
-Radish
-Soybean
-Spinach
-Squash
-Tomato
-Yam
-Ginger
-Sorghum
-Carrot *
-Beetroot *
-Potato *
+* Cassava
+* Corn
+* Cucumber
+* Eggplant
+* Habanero
+* Lettuce
+* Onion
+* Pepper
+* Radish
+* Soybean
+* Spinach
+* Squash
+* Tomato
+* Yam
+* Ginger
+* Sorghum
+* Carrot *
+* Beetroot *
+* Potato *
 
 ### Vinegar Ingredients
-Oat
-Rye
-Rice
-Apricot
-Raspberries
-Wheat *
-Sugar cane *
-Apple *
+* Oat
+* Rye
+* Rice
+* Apricot
+* Raspberries
+* Wheat *
+* Sugar cane *
+* Apple *
 
