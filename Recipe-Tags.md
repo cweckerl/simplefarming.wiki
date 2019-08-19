@@ -1,6 +1,6 @@
 Some recipes in Simple Farming are flexible in what ingredients they require. For instance, making a fruit salad allows you to combine any three fruit types with a bowl. This is made possible with tags. Below are all the tags listed out and their respective items. This may be helpful if you are wondering what items can be used for a fruit salad, vegetable medley, etc.
 
-# Bread
+###  Bread
 Oat bread
 Rye bread
 Rice bread
