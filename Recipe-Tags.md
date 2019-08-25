@@ -98,4 +98,6 @@ Some recipes in Simple Farming are flexible about what ingredients they require.
 * Sugar cane *
 * Apple *
 
-* Indicates items added by Minecraft 
+
+
+The "*" Indicates items added by Minecraft 
