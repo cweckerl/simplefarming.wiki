@@ -92,11 +92,9 @@ Some recipes in Simple Farming are flexible about what ingredients they require.
 * Oat
 * Rye
 * Rice
-* Apricot
-* Raspberries
+* Barley
 * Wheat *
 * Sugar cane *
-* Apple *
 
 
 
