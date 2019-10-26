@@ -4,3 +4,5 @@ Simple Farming is a [Forge](https://files.minecraftforge.net/maven/net/minecraft
 Downloads are available on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/simple-farming)
 
 To view specific mod features, reference the sidebar to the right of this text.
+
+![](https://i.imgur.com/K6XO7K7.png)
