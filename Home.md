@@ -1,5 +1,5 @@
 ### Simple Farming Wiki
-Simple Farming is a [Forge](https://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.14.3.html) 1.14 agriculture mod. It focuses on expanding the vanilla farming system by adding new fruits, vegetables, and meals. 
+Simple Farming is a Minecraft 1.14 agriculture mod for [Forge](https://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.14.3.html). It focuses on expanding the vanilla farming system by adding new fruits, vegetables, and meals. 
 
 Downloads are available on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/simple-farming)
 
