@@ -5,4 +5,6 @@ Downloads are available on [CurseForge](https://www.curseforge.com/minecraft/mc-
 
 To view specific mod features, reference the sidebar to the right of this text.
 
-<img align="center" src="https://i.imgur.com/K6XO7K7.png" width="540" height="435">
+<p align="center">
+<img src="https://i.imgur.com/K6XO7K7.png" width="540" height="435">
+</p>
