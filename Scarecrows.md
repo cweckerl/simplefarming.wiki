@@ -1,1 +1,1 @@
-The scarecrow was a double-high block introduced in the Halloween update for Simple Farming in 2019. This block prevents farmland from being trampled in a 10 block radius. Like flowers, it needs to be planted on some dirt-like block.
+The scarecrow was a double-high block introduced in the Halloween update in 2019. This block prevents farmland from being trampled in a 10 block radius. Like flowers, it needs to be planted on some dirt-like block.
