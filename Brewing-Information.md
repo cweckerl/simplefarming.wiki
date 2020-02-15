@@ -1,4 +1,4 @@
-### Alcohol Brewing
+### Brewing
 Alcohol brewing was fully implemented in update 1.2.3. To create alcohol, a brewing barrel will need to be crafted and placed. Right-clicking the barrel while holding any of the following items will start the fermentation process. During the process, bubble-like particles will be emitted by the barrel. When it is finished, no more particles will be emitted, and the barrel can be right-clicked with an empty glass bottle to drop the finished alcohol item. The items that can be inserted and their products are listed below:
 * Barley -> Beer
 * Cassava -> Cauim
