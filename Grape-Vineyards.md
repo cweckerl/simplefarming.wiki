@@ -1,5 +1,9 @@
 The grape growing process is very different from normal crops. A brief tutorial will be explained below:
 
+For Minecraft versions later than 1.19, watch this: https://www.youtube.com/watch?v=_H-vnFMk26g
+
+Older Minecraft versions:
+
 Planting the grape seeds in the dirt will result in the following plant. You will quickly notice that it grows no grapes.
 ![](https://i.imgur.com/bLC1KJO.png)
 
